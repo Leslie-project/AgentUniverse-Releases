@@ -4,7 +4,9 @@
 
 Agent 宇宙把本机多个 AI 编程工具的会话放进同一间 3D 办公室。谁在执行、谁在等回复、哪个会话出错，可以从工位或桌面胶囊里看见。
 
-![Agent 宇宙中文版看板，使用演示会话](docs/office-zh-CN.jpg)
+![Agent 宇宙的 12 个工位全部坐满。10 个会话执行中，1 个等待回复，1 个出错。](docs/office-zh-CN.jpg)
+
+[观看满员办公室运行演示（16 秒，MP4）](https://github.com/Leslie-project/AgentUniverse-Releases/releases/download/v1.0.1-beta.1/AgentUniverse-Live-Demo.mp4)。打开一条待回复的会话，随后可以看到它恢复执行，以及另一条会话完成后工位与计数的变化。截图和视频使用示例会话录制。
 
 ## 下载并运行
 

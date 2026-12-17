@@ -4,7 +4,9 @@
 
 Agent Universe brings your local coding Agents into one 3D office. See which sessions are running, which need a reply, and which have failed. Keep the desktop capsule nearby for quick checks.
 
-![Agent Universe in English with sample sessions](docs/office-en.jpg)
+![All 12 Agent Universe desks are occupied. Ten sessions are running, one is waiting for a reply, and one has failed.](docs/office-en.jpg)
+
+[Watch the full office in action (16-second MP4)](https://github.com/Leslie-project/AgentUniverse-Releases/releases/download/v1.0.1-beta.1/AgentUniverse-Live-Demo.mp4). The clip opens a waiting session, shows it resume, then follows another session to completion as its desk and the counts update. The images and clip use sample sessions.
 
 ## Download and run
 
